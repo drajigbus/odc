@@ -1,0 +1,21 @@
+id;site;lat;lon;categorie;Q_MW;r_kEUR_an;source_ou_hypothese
+0;Saint-Denis;48.936;2.354;pole;160;15210;Plaine Commune : 1re concentration de data centers d'Europe (Seine-Saint-Denis)
+1;La Courneuve;48.928;2.396;pole;130;13455;"campus de 85 MW annonce a La Courneuve ; ~300 MW reserves a La Courneuve/Saint-Denis/Aubervilliers"
+2;Marcoussis;48.646;2.207;pole;120;11880;Marcoussis (Essonne) : campus Data4 / OpCore (reportage AFP 2025)
+3;Les Ulis;48.682;2.169;pole;60;8640;Les Ulis : parc de datacenters (mission-open-data.fr)
+4;Fouju;48.585;2.745;fast;170;12150;site « fast track » de l'Etat (Seine-et-Marne), raccordement > 700 MW
+5;Montereau;48.383;2.95;fast;130;10350;site « fast track » de l'Etat (Seine-et-Marne)
+6;Escaudain;50.331;3.349;fast;170;10935;site « fast track » de l'Etat (Nord), Data4/Brookfield
+7;Cambrai;50.176;3.235;fast;180;11340;campus IA Brookfield/Data4 de Cambrai (jusqu'a 1 GW annonce)
+8;Amiens (Bosquel);49.9;2.3;fast;130;9315;site « fast track » du Bosquel, a cote d'Amiens
+9;Dunkerque;51.034;2.377;fast;140;9720;site « fast track » du Grand Port Maritime de Dunkerque
+10;Roubaix;50.694;3.175;pole;60;7200;campus OVHcloud de Roubaix
+11;Marseille;43.297;5.381;pole;140;11880;Marseille : 6e hub internet mondial (cables sous-marins), Digital Realty MRS
+12;Strasbourg;48.584;7.746;pole;60;7200;OVHcloud reinvestit un site ArcelorMittal a Strasbourg
+13;Metz (Moselle);49.119;6.173;fast;120;9405;Eclairion : 400 MW sur deux communes de Moselle (position : Metz)
+14;Lyon;45.749;4.848;metro;80;8100;metropole regionale (hypothese de modelisation)
+15;Bordeaux;44.841;-0.58;metro;60;7200;metropole regionale (hypothese de modelisation)
+16;Toulouse;43.604;1.444;metro;60;7200;metropole regionale (hypothese de modelisation)
+17;Nantes;47.217;-1.553;metro;60;7200;metropole regionale (hypothese de modelisation)
+18;Rennes;48.111;-1.674;metro;50;6750;metropole regionale (hypothese de modelisation)
+19;Nice;43.703;7.266;metro;50;6750;metropole regionale (hypothese de modelisation)

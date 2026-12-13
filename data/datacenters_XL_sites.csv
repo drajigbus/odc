@@ -1,0 +1,351 @@
+id;site;lat;lon;origine;Q_MW;r_kEUR_an
+0;Saint-Denis;48.936;2.354;reel (source publique);23;7196
+1;La Courneuve;48.928;2.396;reel (source publique);20;7020
+2;Marcoussis;48.646;2.207;reel (source publique);18;6372
+3;Les Ulis;48.682;2.169;reel (source publique);10;5940
+4;Fouju;48.585;2.745;reel (source publique);25;5625
+5;Montereau;48.383;2.950;reel (source publique);20;5400
+6;Escaudain;50.331;3.349;reel (source publique);25;5062
+7;Cambrai;50.176;3.235;reel (source publique);27;5144
+8;Amiens (Bosquel);49.900;2.300;reel (source publique);20;4860
+9;Dunkerque;51.034;2.377;reel (source publique);22;4941
+10;Roubaix;50.694;3.175;reel (source publique);10;4950
+11;Marseille;43.297;5.381;reel (source publique);22;6039
+12;Strasbourg;48.584;7.746;reel (source publique);9;4905
+13;Metz (Moselle);49.119;6.173;reel (source publique);18;5044
+14;Lyon;45.749;4.848;reel (source publique);13;5085
+15;Bordeaux;44.841;-0.580;reel (source publique);10;4950
+16;Toulouse;43.604;1.444;reel (source publique);10;4950
+17;Nantes;47.217;-1.553;reel (source publique);9;4905
+18;Rennes;48.111;-1.674;reel (source publique);8;4860
+19;Nice;43.703;7.266;reel (source publique);8;4860
+20;S001 (Marne La Vallée);48.827;2.614;synthetique;5;5670
+21;S002 (Asnières-sur-Seine);48.914;2.339;synthetique;6;5724
+22;S003 (Maison Blanche);48.840;2.451;synthetique;5;5670
+23;S004 (Cugnaux);43.528;1.342;synthetique;5;4300
+24;S005 (Nîmes);43.866;4.391;synthetique;5;4914
+25;S006 (Lyon 08);45.679;4.928;synthetique;7;4382
+26;S007 (Nanterre);48.898;2.122;synthetique;7;5778
+27;S008 (Châteauroux);46.855;1.761;synthetique;5;4772
+28;S009 (Nîmes);43.851;4.340;synthetique;5;4300
+29;S010 (Le Mée-sur-Seine);48.497;2.595;synthetique;5;5670
+30;S011 (Yerres);48.718;2.497;synthetique;5;5670
+31;S012 (Mandelieu-la-Napoule);43.510;6.884;synthetique;5;4678
+32;S013 (Savigny-le-Temple);48.592;2.672;synthetique;5;5670
+33;S014 (Lyon);45.694;4.828;synthetique;5;4300
+34;S015 (Alès);44.144;4.054;synthetique;6;4388
+35;S016 (Dunkirk);51.028;2.376;synthetique;10;4504
+36;S017 (Montivilliers);49.584;0.168;synthetique;6;4484
+37;S018 (Meaux);48.985;2.860;synthetique;5;5670
+38;S019 (Cachan);48.763;2.408;synthetique;10;5940
+39;S020 (Bel-Air);48.829;2.488;synthetique;7;5778
+40;S021 (Oullins);45.741;4.789;synthetique;8;4666
+41;S022 (Toulouse);43.588;1.464;synthetique;13;5339
+42;S023 (Lyon);45.767;4.808;synthetique;5;5150
+43;S024 (Dijon);47.293;4.996;synthetique;5;5103
+44;S025 (Amiens);49.904;2.229;synthetique;5;5008
+45;S026 (Calais);50.903;1.938;synthetique;14;4720
+46;S027 (Mâcon);46.302;4.803;synthetique;5;4820
+47;S028 (Marseille);43.269;5.352;synthetique;7;4911
+48;S029 (Bastia);42.737;9.512;synthetique;5;5103
+49;S030 (Maison Blanche);48.861;2.366;synthetique;11;5994
+50;S031 (Asnières-sur-Seine);48.931;2.350;synthetique;6;5724
+51;S032 (Paris 06 Luxembourg);48.837;2.395;synthetique;5;5670
+52;S033 (Mandelieu-la-Napoule);43.492;6.877;synthetique;5;4347
+53;S034 (Lille);50.646;3.010;synthetique;5;5056
+54;S035 (Marseille 07);43.260;5.389;synthetique;5;4725
+55;S036 (Paris 16 Passy);48.865;2.265;synthetique;5;5670
+56;S037 (Lyon 09);45.790;4.816;synthetique;6;5152
+57;S038 (Montmorency);48.972;2.242;synthetique;5;5670
+58;S039 (La Seyne-sur-Mer);43.129;5.854;synthetique;5;5103
+59;S040 (Saint-Nazaire);47.312;-2.212;synthetique;9;5101
+60;S041 (La Baule-Escoublac);47.281;-2.399;synthetique;5;4725
+61;S042 (Mazargues);43.250;5.469;synthetique;7;4671
+62;S043 (Saint-Quentin-en-Yvelines);48.789;2.040;synthetique;5;5670
+63;S044 (Picpus);48.880;2.426;synthetique;5;5670
+64;S045 (Chenôve);47.279;5.059;synthetique;5;4300
+65;S046 (Marseille);43.299;5.379;synthetique;5;4394
+66;S047 (Saint-Loup);43.286;5.471;synthetique;10;5049
+67;S048 (Muret);43.487;1.305;synthetique;5;4536
+68;S049 (Vesoul);47.637;6.187;synthetique;5;4961
+69;S050 (Troyes);48.323;4.156;synthetique;5;4678
+70;S051 (Paris 10 Entrepôt);48.853;2.298;synthetique;9;5886
+71;S052 (Sorgues);44.036;4.924;synthetique;5;4961
+72;S053 (Saint-Brieuc);48.535;-2.747;synthetique;5;4347
+73;S054 (Ajaccio);41.914;8.748;synthetique;5;4394
+74;S055 (Paris 17 Batignolles-Monceau);48.858;2.383;synthetique;5;5670
+75;S056 (Vauréal);48.986;2.023;synthetique;5;5670
+76;S057 (Paris);48.849;2.346;synthetique;5;5670
+77;S058 (Montigny-le-Bretonneux);48.767;2.054;synthetique;5;5670
+78;S059 (Albi);43.910;2.081;synthetique;5;5008
+79;S060 (Illkirch-Graffenstaden);48.531;7.716;synthetique;5;4630
+80;S061 (Rouen);49.465;1.060;synthetique;5;4394
+81;S062 (Dijon);47.315;5.017;synthetique;5;4489
+82;S063 (Clamart);48.813;2.277;synthetique;9;5886
+83;S064 (Paris);48.850;2.319;synthetique;5;5670
+84;S065 (Paris);48.923;2.324;synthetique;5;5670
+85;S066 (Vendôme);47.773;1.080;synthetique;5;5008
+86;S067 (Blois);47.579;1.319;synthetique;5;4772
+87;S068 (Le Petit-Quevilly);49.407;1.064;synthetique;5;4300
+88;S069 (Meyzieu);45.761;5.011;synthetique;5;5056
+89;S070 (Lille);50.641;3.005;synthetique;14;5233
+90;S071 (Paris 18 Buttes-Montmartre);48.874;2.444;synthetique;11;5994
+91;S072 (La Ciotat);43.167;5.632;synthetique;11;4895
+92;S073 (Chatou);48.859;2.166;synthetique;5;5670
+93;S074 (Paris 11 Popincourt);48.880;2.330;synthetique;5;5670
+94;S075 (Montargis);48.045;2.812;synthetique;29;5747
+95;S076 (Hautmont);50.270;3.942;synthetique;8;4811
+96;S077 (Marseille 13);43.315;5.362;synthetique;7;5152
+97;S078 (Pessac);44.750;-0.659;synthetique;6;4675
+98;S079 (Montivilliers);49.539;0.130;synthetique;5;5150
+99;S080 (Marseille 03);43.268;5.392;synthetique;5;4536
+100;S081 (Carvin);50.480;2.997;synthetique;5;5056
+101;S082 (Éragny);48.996;2.110;synthetique;5;5670
+102;S083 (Martigues);43.396;5.097;synthetique;6;4532
+103;S084 (Toulouse);43.608;1.442;synthetique;5;4347
+104;S085 (Villers-lès-Nancy);48.622;6.085;synthetique;7;5056
+105;S086 (Marseille);43.358;5.350;synthetique;7;4574
+106;S087 (Paris);48.833;2.333;synthetique;10;5940
+107;S088 (Paris);48.902;2.286;synthetique;12;6048
+108;S089 (Saint-Mandé);48.833;2.347;synthetique;13;6102
+109;S090 (Schiltigheim);48.582;7.668;synthetique;5;5103
+110;S091 (Le Vésinet);48.958;2.176;synthetique;7;5778
+111;S092 (Roubaix);50.695;3.174;synthetique;9;5150
+112;S093 (Argenteuil);48.939;2.218;synthetique;6;5724
+113;S094 (Besançon);47.249;6.020;synthetique;5;4630
+114;S095 (Maurepas);48.697;1.906;synthetique;5;5670
+115;S096 (Trappes);48.761;2.068;synthetique;5;5670
+116;S097 (Saint-Genis-Laval);45.715;4.849;synthetique;5;5008
+117;S098 (Plaine du Var);43.633;7.164;synthetique;5;4442
+118;S099 (Paris);48.874;2.325;synthetique;5;5670
+119;S100 (Istres);43.508;5.002;synthetique;5;4300
+120;S101 (Saint-Cyr-l'École);48.764;2.149;synthetique;5;5670
+121;S102 (Paris);48.912;2.327;synthetique;5;5670
+122;S103 (Châtillon);48.829;2.384;synthetique;7;5778
+123;S104 (Goussainville);49.081;2.442;synthetique;9;5886
+124;S105 (Draguignan);43.586;6.494;synthetique;5;4820
+125;S106 (Vitrolles);43.447;5.208;synthetique;5;4820
+126;S107 (Haubourdin);50.609;2.992;synthetique;5;5150
+127;S108 (Dijon);47.353;5.021;synthetique;5;4961
+128;S109 (Vitré);48.167;-1.283;synthetique;5;4772
+129;S110 (Chamalières);45.779;3.069;synthetique;5;4820
+130;S111 (Concarneau);47.824;-3.976;synthetique;5;5103
+131;S112 (Cholet);47.059;-0.887;synthetique;5;4914
+132;S113 (Saint-Étienne);45.464;4.381;synthetique;5;4961
+133;S114 (Romans-sur-Isère);45.043;5.024;synthetique;5;4820
+134;S115 (Toulouse);43.642;1.501;synthetique;5;4300
+135;S116 (Blois);47.596;1.334;synthetique;6;5199
+136;S117 (Ris-Orangis);48.679;2.356;synthetique;5;5670
+137;S118 (Paris 10 Entrepôt);48.872;2.333;synthetique;5;5670
+138;S119 (Saumur);47.254;-0.035;synthetique;5;5103
+139;S120 (Nantes);47.211;-1.570;synthetique;6;4532
+140;S121 (Le Mans);48.048;0.219;synthetique;5;5008
+141;S122 (Limoges);45.824;1.201;synthetique;5;4394
+142;S123 (Brest);48.422;-4.434;synthetique;5;4725
+143;S124 (Liévin);50.402;2.741;synthetique;5;4489
+144;S125 (Cenon);44.857;-0.578;synthetique;10;4702
+145;S126 (Blanquefort);44.883;-0.659;synthetique;5;5008
+146;S127 (Vallauris);43.577;7.071;synthetique;5;4961
+147;S128 (Lyon 08);45.693;4.857;synthetique;5;5198
+148;S129 (Asnières-sur-Seine);48.877;2.215;synthetique;5;5670
+149;S130 (Noisy-le-Grand);48.866;2.587;synthetique;13;6102
+150;S131 (Roquette);48.899;2.404;synthetique;5;5670
+151;S132 (Paris 19 Buttes-Chaumont);48.850;2.349;synthetique;5;5670
+152;S133 (Aubervilliers);48.934;2.381;synthetique;22;6588
+153;S134 (Nantes);47.212;-1.643;synthetique;5;4867
+154;S135 (Pont-à-Mousson);48.918;6.107;synthetique;5;4442
+155;S136 (Saint-Dié-des-Vosges);48.295;6.974;synthetique;5;5008
+156;S137 (Paris);48.794;2.346;synthetique;5;5670
+157;S138 (Calais);50.957;1.809;synthetique;6;4770
+158;S139 (Rillieux-la-Pape);45.766;4.858;synthetique;10;5198
+159;S140 (Alfortville);48.855;2.451;synthetique;5;5670
+160;S141 (Douarnenez);48.080;-4.325;synthetique;11;4845
+161;S142 (Thonon-les-Bains);46.354;6.468;synthetique;5;4914
+162;S143 (Paris 16 Passy);48.845;2.223;synthetique;5;5670
+163;S144 (Orange);44.137;4.744;synthetique;5;4442
+164;S145 (Marne La Vallée);48.847;2.675;synthetique;5;5670
+165;S146 (Viry-Châtillon);48.651;2.461;synthetique;5;5670
+166;S147 (Nice);43.680;7.218;synthetique;5;4300
+167;S148 (La Blancarde);43.286;5.424;synthetique;5;4394
+168;S149 (Liévin);50.413;2.779;synthetique;6;4532
+169;S150 (Pierrefitte-sur-Seine);48.964;2.364;synthetique;5;5670
+170;S151 (Marseille 08);43.230;5.325;synthetique;5;4252
+171;S152 (Aubagne);43.290;5.570;synthetique;7;4671
+172;S153 (Vandœuvre-lès-Nancy);48.590;6.153;synthetique;9;5003
+173;S154 (Carcassonne);43.219;2.340;synthetique;7;5200
+174;S155 (Athis-Mons);48.709;2.361;synthetique;6;5724
+175;S156 (Ajaccio);41.908;8.831;synthetique;5;4867
+176;S157 (Sainte-Marguerite);48.868;2.428;synthetique;5;5670
+177;S158 (Maubeuge);50.293;3.978;synthetique;9;4611
+178;S159 (Versailles);48.790;2.167;synthetique;5;5670
+179;S160 (Paris 10 Entrepôt);48.864;2.370;synthetique;5;5670
+180;S161 (Paris);48.854;2.351;synthetique;8;5832
+181;S162 (Belfort);47.640;6.840;synthetique;5;4583
+182;S163 (Aix-en-Provence);43.530;5.472;synthetique;5;4394
+183;S164 (Martigues);43.422;5.101;synthetique;5;4867
+184;S165 (Marseille 13);43.317;5.451;synthetique;5;5008
+185;S166 (Saint-Ambroise);48.895;2.418;synthetique;5;5670
+186;S167 (Lyon);45.729;4.870;synthetique;5;4347
+187;S168 (Béziers);43.313;3.175;synthetique;5;5008
+188;S169 (Dole);47.027;5.449;synthetique;5;4820
+189;S170 (Villeurbanne);45.773;4.926;synthetique;5;4961
+190;S171 (Paris 16 Passy);48.839;2.317;synthetique;19;6426
+191;S172 (Saint-Étienne);45.443;4.391;synthetique;5;4630
+192;S173 (Reims);49.329;3.994;synthetique;5;5150
+193;S174 (Sainte-Marguerite);43.303;5.350;synthetique;5;5008
+194;S175 (Bobigny);48.920;2.418;synthetique;7;5778
+195;S176 (Paris 18 Buttes-Montmartre);48.887;2.367;synthetique;18;6372
+196;S177 (Levallois-Perret);48.904;2.319;synthetique;5;5670
+197;S178 (Pessac);44.811;-0.680;synthetique;5;5056
+198;S179 (Schiltigheim);48.639;7.833;synthetique;5;4772
+199;S180 (Nancy);48.656;6.224;synthetique;6;5199
+200;S181 (Aix-les-Bains);45.707;5.845;synthetique;6;4913
+201;S182 (Paris 17 Batignolles-Monceau);48.921;2.402;synthetique;5;5670
+202;S183 (Marseille 02);43.292;5.358;synthetique;5;4442
+203;S184 (Marignane);43.474;5.173;synthetique;5;5008
+204;S185 (Villemomble);48.914;2.532;synthetique;8;5832
+205;S186 (Rodez);44.405;2.539;synthetique;5;4725
+206;S187 (Marne La Vallée);48.837;2.644;synthetique;5;5670
+207;S188 (Charenton-le-Pont);48.837;2.317;synthetique;7;5778
+208;S189 (Herblay-sur-Seine);48.977;2.170;synthetique;5;5670
+209;S190 (Épernay);49.037;3.947;synthetique;5;4583
+210;S191 (Courbevoie);48.910;2.188;synthetique;9;5886
+211;S192 (Marseille);43.297;5.381;synthetique;5;4914
+212;S193 (Marseille 14);43.315;5.329;synthetique;5;4961
+213;S194 (Blois);47.620;1.337;synthetique;6;4436
+214;S195 (Sevran);48.988;2.487;synthetique;5;5670
+215;S196 (Châteauroux);46.844;1.645;synthetique;5;4725
+216;S197 (Caen);49.139;-0.292;synthetique;6;4913
+217;S198 (Pontivy);48.117;-3.032;synthetique;9;4464
+218;S199 (Cholet);47.032;-0.928;synthetique;5;4914
+219;S200 (Liévin);50.405;2.729;synthetique;7;5104
+220;S201 (Pantin);48.858;2.372;synthetique;8;5832
+221;S202 (Cergy-Pontoise);49.082;2.098;synthetique;11;5994
+222;S203 (Saint-Priest);45.692;4.942;synthetique;5;4394
+223;S204 (Gentilly);48.795;2.418;synthetique;10;5940
+224;S205 (Cergy);49.034;2.071;synthetique;10;5940
+225;S206 (Marseille);43.254;5.365;synthetique;5;4583
+226;S207 (Seynod);45.906;6.024;synthetique;5;4820
+227;S208 (Villeneuve-Saint-Georges);48.688;2.510;synthetique;5;5670
+228;S209 (Avignon);43.984;4.805;synthetique;10;5000
+229;S210 (Niort);46.332;-0.502;synthetique;11;5095
+230;S211 (Sainte-Marguerite);48.883;2.322;synthetique;5;5670
+231;S212 (Saint-Genis-Laval);45.729;4.852;synthetique;5;4347
+232;S213 (Draguignan);43.471;6.476;synthetique;5;4252
+233;S214 (Belfort);47.699;6.793;synthetique;5;4442
+234;S215 (Levallois-Perret);48.855;2.293;synthetique;7;5778
+235;S216 (Colombes);48.920;2.271;synthetique;7;5778
+236;S217 (Bischheim);48.545;7.766;synthetique;11;5295
+237;S218 (Chaumont);48.159;5.149;synthetique;10;4702
+238;S219 (Perpignan);42.709;2.919;synthetique;14;5438
+239;S220 (Mandelieu-la-Napoule);43.563;6.945;synthetique;5;4725
+240;S221 (Blagnac);43.582;1.376;synthetique;7;4863
+241;S222 (Marseille);43.283;5.351;synthetique;5;4961
+242;S223 (Toulouse);43.602;1.348;synthetique;5;4772
+243;S224 (Paris);48.838;2.271;synthetique;5;5670
+244;S225 (Épinay-sur-Seine);48.905;2.328;synthetique;5;5670
+245;S226 (Marseille 14);43.342;5.285;synthetique;6;4532
+246;S227 (Bourg-en-Bresse);46.213;5.172;synthetique;8;4957
+247;S228 (Paris 16 Passy);48.809;2.226;synthetique;9;5886
+248;S229 (Maison Blanche);48.826;2.348;synthetique;5;5670
+249;S230 (Marseille 12);43.296;5.416;synthetique;7;4574
+250;S231 (Paris 14 Observatoire);48.819;2.351;synthetique;5;5670
+251;S232 (Seynod);45.912;6.025;synthetique;5;4914
+252;S233 (Versailles);48.806;2.172;synthetique;10;5940
+253;S234 (Marseille);43.315;5.321;synthetique;5;4867
+254;S235 (Lyon);45.760;4.805;synthetique;8;5103
+255;S236 (Paris 18 Buttes-Montmartre);48.892;2.344;synthetique;5;5670
+256;S237 (Meudon);48.815;2.203;synthetique;5;5670
+257;S238 (Boulogne-Billancourt);48.849;2.237;synthetique;15;6210
+258;S239 (Marmande);44.478;0.118;synthetique;5;4442
+259;S240 (Savigny-le-Temple);48.579;2.492;synthetique;10;5940
+260;S241 (Metz);49.121;6.068;synthetique;6;4770
+261;S242 (Saint-Nazaire);47.272;-2.220;synthetique;5;4394
+262;S243 (Maisons-Alfort);48.834;2.402;synthetique;5;5670
+263;S244 (Lyon 07);45.764;4.872;synthetique;5;5103
+264;S245 (La Rochelle);46.148;-1.152;synthetique;5;4300
+265;S246 (Paris);48.861;2.377;synthetique;5;5670
+266;S247 (Pontoise);49.062;2.101;synthetique;5;5670
+267;S248 (Bourg-en-Bresse);46.178;5.206;synthetique;17;4791
+268;S249 (Thiais);48.744;2.389;synthetique;5;5670
+269;S250 (Calais);50.942;1.943;synthetique;7;5104
+270;S251 (Saint-Michel-sur-Orge);48.644;2.235;synthetique;5;5670
+271;S252 (Bruay-la-Buissière);50.479;2.558;synthetique;6;5152
+272;S253 (Croix);50.666;3.164;synthetique;6;4341
+273;S254 (Marne La Vallée);48.879;2.675;synthetique;5;5670
+274;S255 (Paris);48.806;2.321;synthetique;7;5778
+275;S256 (Sin-le-Noble);50.386;3.113;synthetique;9;5052
+276;S257 (Aix-les-Bains);45.711;5.960;synthetique;5;4300
+277;S258 (Le Chesnay);48.824;2.086;synthetique;5;5670
+278;S259 (Lyon);45.751;4.850;synthetique;5;4820
+279;S260 (Villeneuve-sur-Lot);44.436;0.742;synthetique;5;4442
+280;S261 (Évry);48.616;2.480;synthetique;5;5670
+281;S262 (Paris);48.854;2.343;synthetique;12;6048
+282;S263 (Saint-Ambroise);48.850;2.313;synthetique;10;5940
+283;S264 (Savigny-le-Temple);48.566;2.592;synthetique;9;5886
+284;S265 (Nantes);47.193;-1.608;synthetique;7;5248
+285;S266 (Torcy);48.841;2.648;synthetique;5;5670
+286;S267 (Paris 14 Observatoire);48.839;2.339;synthetique;5;5670
+287;S268 (Hérouville-Saint-Clair);49.195;-0.318;synthetique;6;5104
+288;S269 (Marseille 13);43.348;5.450;synthetique;5;4536
+289;S270 (Lyon 03);45.773;4.907;synthetique;10;5346
+290;S271 (Villiers-le-Bel);49.075;2.391;synthetique;9;5886
+291;S272 (Bourg-en-Bresse);46.156;5.152;synthetique;11;4745
+292;S273 (Thiais);48.706;2.370;synthetique;5;5670
+293;S274 (Strasbourg);48.615;7.697;synthetique;6;5199
+294;S275 (Chenôve);47.321;4.934;synthetique;5;4820
+295;S276 (Paris 15 Vaugirard);48.838;2.354;synthetique;5;5670
+296;S277 (Mayenne);48.265;-0.672;synthetique;5;4820
+297;S278 (Lens);50.464;2.789;synthetique;9;5396
+298;S279 (Rezé);47.168;-1.563;synthetique;5;4300
+299;S280 (Paris 15 Vaugirard);48.842;2.193;synthetique;5;5670
+300;S281 (Mantes-la-Ville);48.970;1.638;synthetique;9;4758
+301;S282 (Saint-Étienne);45.388;4.448;synthetique;7;4767
+302;S283 (Saint-Maur-des-Fossés);48.852;2.435;synthetique;6;5724
+303;S284 (Les Olives);43.330;5.463;synthetique;5;4772
+304;S285 (Argenteuil);48.889;2.209;synthetique;6;5724
+305;S286 (Lambersart);50.643;2.997;synthetique;10;5445
+306;S287 (Annecy-le-Vieux);45.948;6.213;synthetique;5;4914
+307;S288 (Paris 15 Vaugirard);48.847;2.287;synthetique;5;5670
+308;S289 (Laval);48.033;-0.811;synthetique;5;4300
+309;S290 (Rennes);48.111;-1.693;synthetique;5;4442
+310;S291 (Vélizy-Villacoublay);48.751;2.120;synthetique;5;5670
+311;S292 (Saint-Louis);47.590;7.484;synthetique;5;4914
+312;S293 (Le Creusot);46.772;4.437;synthetique;5;5008
+313;S294 (Firminy);45.353;4.370;synthetique;5;4347
+314;S295 (Carrières-sous-Poissy);48.943;2.037;synthetique;5;5670
+315;S296 (Rennes);48.097;-1.646;synthetique;5;5056
+316;S297 (Noisy-le-Sec);48.869;2.475;synthetique;5;5670
+317;S298 (Couëron);47.144;-1.703;synthetique;5;4536
+318;S299 (Riom);45.914;3.105;synthetique;8;5200
+319;S300 (Rouen);49.485;1.156;synthetique;5;4489
+320;S301 (Champs-sur-Marne);48.822;2.507;synthetique;6;5724
+321;S302 (Palaiseau);48.735;2.233;synthetique;5;5670
+322;S303 (Marseille 09);43.283;5.351;synthetique;5;4442
+323;S304 (Dammarie-les-Lys);48.499;2.670;synthetique;5;5670
+324;S305 (Villepinte);48.976;2.598;synthetique;5;5670
+325;S306 (Paris);48.914;2.317;synthetique;5;5670
+326;S307 (Villiers-sur-Marne);48.855;2.477;synthetique;5;5670
+327;S308 (Cognac);45.717;-0.300;synthetique;8;5249
+328;S309 (Metz);49.101;6.184;synthetique;5;4772
+329;S310 (Marseille 06);43.289;5.377;synthetique;6;5056
+330;S311 (Gap);44.539;6.079;synthetique;5;4867
+331;S312 (Toulon);43.080;5.899;synthetique;6;4341
+332;S313 (Saint-Brieuc);48.543;-2.739;synthetique;11;4895
+333;S314 (Rennes);48.125;-1.648;synthetique;6;4388
+334;S315 (Gujan-Mestras);44.675;-1.112;synthetique;5;4678
+335;S316 (Nice);43.695;7.268;synthetique;6;4627
+336;S317 (Le Mans);47.979;0.189;synthetique;5;4772
+337;S318 (Évry);48.564;2.423;synthetique;5;5670
+338;S319 (Mérignac);44.856;-0.638;synthetique;9;5199
+339;S320 (Montpellier);43.634;3.799;synthetique;18;5098
+340;S321 (Paris 19 Buttes-Chaumont);48.858;2.293;synthetique;11;5994
+341;S322 (Sallanches);45.943;6.641;synthetique;5;4961
+342;S323 (Caen);49.129;-0.352;synthetique;6;4818
+343;S324 (Rennes);48.138;-1.708;synthetique;5;4536
+344;S325 (Rueil-Malmaison);48.888;2.115;synthetique;6;5724
+345;S326 (Paris 14 Observatoire);48.853;2.348;synthetique;5;5670
+346;S327 (Garges-lès-Gonesse);48.962;2.385;synthetique;5;5670
+347;S328 (Cavaillon);43.834;5.047;synthetique;5;4394
+348;S329 (Le Grand-Quevilly);49.407;1.082;synthetique;6;4579
+349;S330 (Le Pontet);43.926;4.839;synthetique;5;5103
